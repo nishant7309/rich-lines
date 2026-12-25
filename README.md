@@ -17,9 +17,11 @@ All coordinates are exact, so every count can be verified independently.
 | 14 | 196 | 49 | `k14_n196_49.json` |
 | 15 | 225 | 50 | `k15_n225_50.json` |
 | 16 | 256 | 54 | `k16_n256_54.json` |
+| 25 | 625 | 81 | `k25_n625_81.json` |
+| 26 | 676 | 85 | `k26_n676_85.json` |
 
 N. D. Elkies ([arXiv:math/0612749](https://arxiv.org/abs/math/0612749), Question 1a) asked whether 3n+3 is the maximum
-for even n. The sets for n = 6, 8, 10, 12, 14 and 16 have more lines than that. The count for n = 7 is not new: it also
+for even n. The sets for n = 6, 8, 10, 12, 14, 16 and 26 have more lines than that. The count for n = 7 is not new: it also
 follows from an arrangement of X. Roulleau ([arXiv:2306.01053](https://arxiv.org/abs/2306.01053), Example 21).
 
 ## Format
