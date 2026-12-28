@@ -1,0 +1,1 @@
+Compile in this order (Lean 4.33.1 with Mathlib), each with -o into a folder on LEAN_PATH: Twenty_Data, Twenty_ChkA to Twenty_ChkE, Twenty, Audit

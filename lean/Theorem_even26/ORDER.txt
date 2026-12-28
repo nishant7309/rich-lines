@@ -1,0 +1,2 @@
+Compile in this order (Lean 4.33.1 with Mathlib), each with -o into a folder on LEAN_PATH:
+Main_Rings Od3_Gal Od3_Trig Od3_Set Main_Lines Transfer Main_Core Main_Set OddC_Fill Od3_Star Poly Od3_Final Ev26_Gal Ev26_Trig Ev26_Set Ev26_Star Ev26_Master Ev26_CaseA Ev26_CaseB Ev26_CaseT Ev26_Count Ev26_Join TwentySix_Ring TwentySix_Data TwentySix_ChkA TwentySix_ChkB TwentySix_ChkC TwentySix Ev26_Final Audit
